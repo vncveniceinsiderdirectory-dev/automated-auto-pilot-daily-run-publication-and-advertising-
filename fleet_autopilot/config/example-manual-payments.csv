@@ -1,0 +1,1 @@
+source,account,payment_id,paid_at,amount_cents,refunded_cents,currency,status,test,bot,stripe_payment_link_id,stripe_product_id,business_sale,evidence,economic_id

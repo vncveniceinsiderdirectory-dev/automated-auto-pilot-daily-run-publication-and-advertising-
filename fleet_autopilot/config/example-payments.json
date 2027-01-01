@@ -1,0 +1,11 @@
+{
+  "as_of": "2027-01-01",
+  "retrieved_at": "2027-01-01T08:00:00-08:00",
+  "example": true,
+  "coverage": {
+    "stripe": false,
+    "cashapp": false
+  },
+  "coverage_note": "EXAMPLE seed only. No live payment data has been imported. Totals are unverified, not zero. Do not treat this file as revenue.",
+  "payments": []
+}

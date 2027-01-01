@@ -1,0 +1,4 @@
+# Fleet autopilot only. The existing root requirements.txt is unchanged.
+requests>=2.32
+PyYAML>=6.0
+pytest>=8.0

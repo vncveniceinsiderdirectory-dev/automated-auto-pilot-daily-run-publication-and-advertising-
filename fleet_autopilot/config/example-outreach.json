@@ -1,0 +1,18 @@
+{
+  "example": true,
+  "note": "EXAMPLE outreach records only. These are not real people or real leads.",
+  "leads": [
+    {
+      "id": "example-lead-1",
+      "label": "EXAMPLE lead — not a real person",
+      "last_outreach_at": "2026-12-28T10:00:00-08:00",
+      "replied": false
+    },
+    {
+      "id": "example-lead-2",
+      "label": "EXAMPLE lead that already replied — not a real person",
+      "last_outreach_at": "2026-12-20T10:00:00-08:00",
+      "replied": true
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+# Dry-run by default. Adapters send only when FLEET_AUTOPILOT_LIVE=1
+# and the CLI is invoked with --live. GitHub Actions always uses --dry-run.
+rules:
+  - id: daily-commercial-post
+    enabled: true
+    when:
+      type: schedule
+      cadence: daily
+    then:
+      adapter: x
+      action: post
+      payload:
+        text: "Venetian Threads LLC, Venice CA 90291. Local goods from the Abbot Kinney corridor."
+
+  - id: follow-up-no-reply
+    enabled: true
+    when:
+      type: outreach_no_reply
+      days: 3
+    then:
+      adapter: gmail
+      action: draft_followup
+      payload:
+        subject: "Following up from Venetian Threads LLC"
+        body: "EXAMPLE follow-up draft. Replace with a real reviewed message before any live send."
+
+  - id: alert-on-new-payment
+    enabled: true
+    when:
+      type: new_payment
+    then:
+      adapter: webhook
+      action: notify
+      payload:
+        event: new_payment
+
+  - id: flag-zero-dollar-bots
+    enabled: true
+    when:
+      type: rescope_bot
+    then:
+      adapter: webhook
+      action: notify
+      payload:
+        event: rescope_bot
