@@ -1,0 +1,233 @@
+{
+  "ai-infrastructure-tutor": {
+    "bot_name": "AI Infrastructure Tutor",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/ai-infrastructure-tutor/index.html",
+    "stripe_payment_link_id": "plink_1UrLVO5y5FnFWewg6i0hHY5J",
+    "stripe_checkout_url": "https://buy.stripe.com/3cI28k77Z2ns93s0b3bbG0B",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "bot-forge-ai-tutor": {
+    "bot_name": "Bot Forge & AI Tutor",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/bot-forge-ai-tutor/index.html",
+    "stripe_payment_link_id": "plink_1UrLWr5y5FnFWewg3Ej0uu2W",
+    "stripe_checkout_url": "https://buy.stripe.com/00wcMYakb2nsenMaPHbbG0C",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "ai-infrastructure-orchestrator": {
+    "bot_name": "AI Infrastructure Orchestrator",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/ai-infrastructure-orchestrator/index.html",
+    "stripe_payment_link_id": "plink_1UrLWv5y5FnFWewgty9ieVxJ",
+    "stripe_checkout_url": "https://buy.stripe.com/14AdR263V4vA1B0aPHbbG0D",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "github-repo-updater": {
+    "bot_name": "GitHub Repo Updater",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/github-repo-updater/index.html",
+    "stripe_payment_link_id": "plink_1UrLWz5y5FnFWewgqGy7AbDr",
+    "stripe_checkout_url": "https://buy.stripe.com/dRmfZagIz0fk93s7DvbbG0E",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "venice-web-builder": {
+    "bot_name": "Venice Web Builder",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/venice-web-builder/index.html",
+    "stripe_payment_link_id": "plink_1UrLX35y5FnFWewgUZJBh7Mz",
+    "stripe_checkout_url": "https://buy.stripe.com/7sY9AM1NFaTY3J80b3bbG0F",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "venice-designer-bot": {
+    "bot_name": "Venice Designer Bot",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/venice-designer-bot/index.html",
+    "stripe_payment_link_id": "plink_1UrLX85y5FnFWewg6daQQyfy",
+    "stripe_checkout_url": "https://buy.stripe.com/dRm4gseArbY22F42jbbbG0G",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "venice-inbox-closer": {
+    "bot_name": "Venice Inbox Closer",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/venice-inbox-closer/index.html",
+    "stripe_payment_link_id": "plink_1UrLXC5y5FnFWewgNd9VdBlG",
+    "stripe_checkout_url": "https://buy.stripe.com/00w7sEdwnbY27Zoe1TbbG0H",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "venice-sales-closer": {
+    "bot_name": "Venice Sales Closer",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/venice-sales-closer/index.html",
+    "stripe_payment_link_id": "plink_1UrLXF5y5FnFWewg3DFUCMHp",
+    "stripe_checkout_url": "https://buy.stripe.com/14A14g77Z6DIfrQ9LDbbG0I",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "venice-lead-machine": {
+    "bot_name": "Venice Lead Machine",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/venice-lead-machine/index.html",
+    "stripe_payment_link_id": "plink_1UrLXJ5y5FnFWewgwOJIzM74",
+    "stripe_checkout_url": "https://buy.stripe.com/bJeaEQcsj4vA0wW3nfbbG0J",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "insider-sales-desk": {
+    "bot_name": "Insider Sales Desk",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/insider-sales-desk/index.html",
+    "stripe_payment_link_id": "plink_1UrLXM5y5FnFWewgUEgq7HQX",
+    "stripe_checkout_url": "https://buy.stripe.com/dRm00cgIzbY2bbA5vnbbG0K",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "venice-real-estate-sales": {
+    "bot_name": "Venice Real Estate Sales",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/venice-real-estate-sales/index.html",
+    "stripe_payment_link_id": "plink_1UrLXQ5y5FnFWewgp3aAUyEG",
+    "stripe_checkout_url": "https://buy.stripe.com/eVq7sEakb9PUdjIcXPbbG0L",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "venice-freelance-desk": {
+    "bot_name": "Venice Freelance Desk",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/venice-freelance-desk/index.html",
+    "stripe_payment_link_id": "plink_1UrLXT5y5FnFWewggX7T6hhp",
+    "stripe_checkout_url": "https://buy.stripe.com/00wbIU4ZRgei2F47DvbbG0M",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "daily-revenue-tracker": {
+    "bot_name": "Daily Revenue Tracker",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/daily-revenue-tracker/index.html",
+    "stripe_payment_link_id": "plink_1UrLXY5y5FnFWewgn8cGRoeO",
+    "stripe_checkout_url": "https://buy.stripe.com/8x25kwbof7HM4Ncga1bbG0N",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "gold-trail-desk": {
+    "bot_name": "Gold Trail Desk",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/gold-trail-desk/index.html",
+    "stripe_payment_link_id": "plink_1UrLXb5y5FnFWewgVd1u2f4s",
+    "stripe_checkout_url": "https://buy.stripe.com/dRm8wI77Z5zEa7w6zrbbG0O",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "venice-ad-bot": {
+    "bot_name": "Venice Ad Bot",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/venice-ad-bot/index.html",
+    "stripe_payment_link_id": "plink_1UrLXf5y5FnFWewgTIMirtD0",
+    "stripe_checkout_url": "https://buy.stripe.com/bJe00c9g7gei0wWf5XbbG0P",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "venice-traffic-flow-bot": {
+    "bot_name": "Venice Traffic Flow Bot",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/venice-traffic-flow-bot/index.html",
+    "stripe_payment_link_id": "plink_1UrLXj5y5FnFWewgHADvM7Ly",
+    "stripe_checkout_url": "https://buy.stripe.com/fZudR2bof6DI1B02jbbbG0Q",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "venice-social-poster": {
+    "bot_name": "Venice Social Poster",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/venice-social-poster/index.html",
+    "stripe_payment_link_id": "plink_1UrLXm5y5FnFWewgxUVEwHXk",
+    "stripe_checkout_url": "https://buy.stripe.com/aFaaEQ4ZR3rw4Nc7DvbbG0R",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "venice-content-engine": {
+    "bot_name": "Venice Content Engine",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/venice-content-engine/index.html",
+    "stripe_payment_link_id": "plink_1UrLY45y5FnFWewg6nKsttGh",
+    "stripe_checkout_url": "https://buy.stripe.com/8x23cobof1jo93s7DvbbG0S",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "venice-brand-studio": {
+    "bot_name": "Venice Brand Studio",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/venice-brand-studio/index.html",
+    "stripe_payment_link_id": "plink_1UrLY85y5FnFWewggwzwcui2",
+    "stripe_checkout_url": "https://buy.stripe.com/14AbIU1NF5zEbbAga1bbG0T",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "venice-listing-ugc-studio": {
+    "bot_name": "Venice Listing & UGC Studio",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/venice-listing-ugc-studio/index.html",
+    "stripe_payment_link_id": "plink_1UrLYB5y5FnFWewg9uOqykpU",
+    "stripe_checkout_url": "https://buy.stripe.com/fZudR263VgeigvU7DvbbG0U",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "clip-desk": {
+    "bot_name": "Clip Desk",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/clip-desk/index.html",
+    "stripe_payment_link_id": "plink_1UrLYE5y5FnFWewgM1oylOOe",
+    "stripe_checkout_url": "https://buy.stripe.com/4gM5kw3VN1jocfE0b3bbG0V",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "game-cruncher": {
+    "bot_name": "Game Cruncher",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/game-cruncher/index.html",
+    "stripe_payment_link_id": "plink_1UrLYI5y5FnFWewg4OLz6FTN",
+    "stripe_checkout_url": "https://buy.stripe.com/7sY00c1NFe6aenMbTLbbG0W",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "kalshi-tennis-bot": {
+    "bot_name": "Kalshi Tennis Bot",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/kalshi-tennis-bot/index.html",
+    "stripe_payment_link_id": "plink_1UrLYL5y5FnFWewgOtJ4HdEx",
+    "stripe_checkout_url": "https://buy.stripe.com/4gMaEQdwnfae1B0cXPbbG0X",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "kalshi-news-sports-edge": {
+    "bot_name": "Kalshi News & Sports Edge",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/kalshi-news-sports-edge/index.html",
+    "stripe_payment_link_id": "plink_1UrLYP5y5FnFWewg3ry6MDqs",
+    "stripe_checkout_url": "https://buy.stripe.com/7sY5kwbofd267Zo4rjbbG0Y",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "kalshi-crypto-macro-desk": {
+    "bot_name": "Kalshi Crypto & Macro Desk",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/kalshi-crypto-macro-desk/index.html",
+    "stripe_payment_link_id": "plink_1UrLYU5y5FnFWewgsfnesObU",
+    "stripe_checkout_url": "https://buy.stripe.com/5kQ5kw9g7d263J85vnbbG0Z",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "kalshi-trading-bot": {
+    "bot_name": "Kalshi Trading Bot",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/kalshi-trading-bot/index.html",
+    "stripe_payment_link_id": "plink_1UrLYY5y5FnFWewg6voDgasR",
+    "stripe_checkout_url": "https://buy.stripe.com/fZu8wI2RJ3rwgvU4rjbbG10",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "finance-stocks-advisor": {
+    "bot_name": "Finance & Stocks Advisor",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/finance-stocks-advisor/index.html",
+    "stripe_payment_link_id": "plink_1UrLYb5y5FnFWewgnxARxZka",
+    "stripe_checkout_url": "https://buy.stripe.com/fZueV6dwn8LQ0wW1f7bbG11",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "money-hunt-bot": {
+    "bot_name": "Money Hunt Bot",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/money-hunt-bot/index.html",
+    "stripe_payment_link_id": "plink_1UrLYf5y5FnFWewgY9Qn3bJX",
+    "stripe_checkout_url": "https://buy.stripe.com/bJe8wI3VNe6agvU9LDbbG12",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "venice-money-finder": {
+    "bot_name": "Venice Money Finder",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/venice-money-finder/index.html",
+    "stripe_payment_link_id": "plink_1UrLYi5y5FnFWewgFVnsfuh8",
+    "stripe_checkout_url": "https://buy.stripe.com/8x200cbofgeifrQ5vnbbG13",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "captain-doggbot": {
+    "bot_name": "Captain Doggbot",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/captain-doggbot/index.html",
+    "stripe_payment_link_id": "plink_1UrLYm5y5FnFWewgTkXKirkO",
+    "stripe_checkout_url": "https://buy.stripe.com/7sY4gsakbbY2gvUf5XbbG14",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "venice-meeting-briefer": {
+    "bot_name": "Venice Meeting Briefer",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/venice-meeting-briefer/index.html",
+    "stripe_payment_link_id": "plink_1UrLYp5y5FnFWewgQ55v2CQs",
+    "stripe_checkout_url": "https://buy.stripe.com/cNi14g77ZaTYdjIe1TbbG15",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "deep-work-crestmont-bot": {
+    "bot_name": "Deep-Work & Crestmont Bot",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/deep-work-crestmont-bot/index.html",
+    "stripe_payment_link_id": "plink_1UrLYt5y5FnFWewgxsQydVEA",
+    "stripe_checkout_url": "https://buy.stripe.com/6oU8wIbof0fk7Zo3nfbbG16",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  },
+  "shopping-bot": {
+    "bot_name": "Shopping Bot",
+    "funnel_url": "https://glcdn.githack.com/mrvenice700/venice-bot-funnels-90291/-/raw/4327598ad2ecdc7849f4ffa039d8df194baf3569/public/shopping-bot/index.html",
+    "stripe_payment_link_id": "plink_1UrLYw5y5FnFWewgELA5ZP8q",
+    "stripe_checkout_url": "https://buy.stripe.com/6oU4gs9g78LQbbAga1bbG17",
+    "stripe_account_id": "acct_1SntFk5y5FnFWewg"
+  }
+}

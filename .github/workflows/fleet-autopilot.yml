@@ -1,0 +1,36 @@
+name: Fleet autopilot
+
+on:
+  push:
+  pull_request:
+  schedule:
+    # 16:00 UTC is morning Pacific time.
+    - cron: "0 16 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-daily-dry-run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install fleet autopilot dependencies
+        run: pip install -r fleet_autopilot/requirements.txt
+      - name: Run tests
+        run: python -m pytest -q
+      - name: Daily scoreboard (example seed unless a restricted Stripe key is present)
+        env:
+          STRIPE_API_KEY: ${{ secrets.STRIPE_API_KEY }}
+        run: |
+          if [ -n "$STRIPE_API_KEY" ]; then
+            python -m fleet_autopilot scoreboard --output-dir fleet_autopilot/data/scoreboard
+          else
+            python -m fleet_autopilot scoreboard --example --output-dir fleet_autopilot/data/scoreboard
+          fi
+      - name: Daily triggers (dry-run only)
+        run: python -m fleet_autopilot run-triggers --dry-run --queue fleet_autopilot/data/queued-actions.json

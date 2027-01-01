@@ -4,3 +4,10 @@ appengine-generated/
 # Local secrets and caches -- never commit these
 .env
 __pycache__/
+.pytest_cache/
+*.pyc
+
+# Fleet autopilot runtime outputs and local brain store
+fleet_autopilot/data/*
+!fleet_autopilot/data/.gitkeep
+*.sqlite
